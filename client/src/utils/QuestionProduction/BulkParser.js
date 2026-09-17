@@ -9,7 +9,7 @@ export const parseBulkQuestions = (input) => {
   let current = null;
   let questionNumber = 0;
 
-  const allowedSubjects = ["Math", "SWE", "Data", "General"];
+  const allowedSubjects = ["Math", "SWE", "Data", "General", "Cloud Computing"];
   const allowedImportTypes = ["mcq", "ddq", "matrix"];
   const allowedMatrixTypes = [
     "addition",
