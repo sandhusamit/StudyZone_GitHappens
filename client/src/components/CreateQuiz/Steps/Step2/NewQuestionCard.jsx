@@ -98,6 +98,7 @@ export default function NewQuestionCard({
                 <option value="SWE">SWE</option>
                 <option value="Data">Data</option>
                 <option value="General">General</option>
+                <option value="Cloud Computing">Cloud Computing</option>
               </select>
             </div>
           </div>
